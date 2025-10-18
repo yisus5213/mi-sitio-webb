@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digi-Talent - Instituto de Educación Tecnológica</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'navy': '#1e3a8a',
+                        'dark-red': '#991b1b'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1e3a8a 0%, #670615 100%);
+        }
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Navigation -->
+     
+    <nav class="bg-white shadow-lg fixed w-full top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <img src="C:\Users\Annel\Desktop\DigiTalent\Logo.png" alt="logo" width="150" height="150">
+                      
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#inicio" class="text-navy hover:text-dark-red px-3 py-2 rounded-md text-sm font-medium transition-colors">Inicio</a>
+                        <a href="#carreras" class="text-navy hover:text-dark-red px-3 py-2 rounded-md text-sm font-medium transition-colors">Carreras</a>
+                        <a href="#nosotros" class="text-navy hover:text-dark-red px-3 py-2 rounded-md text-sm font-medium transition-colors">Nosotros</a>
+                        <a href="#contacto" class="text-navy hover:text-dark-red px-3 py-2 rounded-md text-sm font-medium transition-colors">Contacto</a>
+                    </div>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-btn" class="text-navy hover:text-dark-red">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white border-t">
+                <a href="#inicio" class="text-navy hover:text-dark-red block px-3 py-2 rounded-md text-base font-medium">Inicio</a>
+                <a href="#carreras" class="text-navy hover:text-dark-red block px-3 py-2 rounded-md text-base font-medium">Carreras</a>
+                <a href="#nosotros" class="text-navy hover:text-dark-red block px-3 py-2 rounded-md text-base font-medium">Nosotros</a>
+                <a href="#contacto" class="text-navy hover:text-dark-red block px-3 py-2 rounded-md text-base font-medium">Contacto</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-gradient text-white pt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
+            <div class="text-center">
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">
+                    Bienvenido a <span class="text-yellow-300">Digi-Talent</span>
+                </h1>
+                <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                    Instituto líder en educación tecnológica para jóvenes. Formamos los talentos digitales del futuro.
+                </p>
+                <div class="space-x-4">
+                    <a href="#carreras" class="bg-white text-navy px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors inline-block">
+                        Ver Carreras
+                    </a>
+                    <a href="#contacto" class="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-navy transition-colors inline-block">
+                        Contactar
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carreras Section -->
+    <section id="carreras" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Nuestras Carreras</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">
+                    Ofrecemos programas de pregrado y posgrado diseñados para las demandas del mercado tecnológico actual
+                </p>
+            </div>
+
+            <!-- Carreras de Pregrado -->
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-dark-red mb-8 text-center">Carreras de Pregrado</h3>
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">💻</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Ingeniería en Software</h4>
+                        <p class="text-gray-600 mb-4">Desarrollo de aplicaciones, sistemas web y móviles con las últimas tecnologías.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial/Virtual</li>
+                            <li>• Certificación internacional</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">🤖</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Inteligencia Artificial</h4>
+                        <p class="text-gray-600 mb-4">Machine Learning, Deep Learning y desarrollo de sistemas inteligentes.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial</li>
+                            <li>• Laboratorios especializados</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">🔒</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Ciberseguridad</h4>
+                        <p class="text-gray-600 mb-4">Protección de sistemas, redes y datos contra amenazas digitales.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial</li>
+                            <li>• Certificaciones éticas</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">📊</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Ciencia de Datos</h4>
+                        <p class="text-gray-600 mb-4">Análisis de big data, estadística avanzada y visualización de información.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial/Virtual</li>
+                            <li>• Proyectos reales</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">🎮</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Desarrollo de Videojuegos</h4>
+                        <p class="text-gray-600 mb-4">Creación de experiencias interactivas y entretenimiento digital.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial</li>
+                            <li>• Estudio de desarrollo</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-6 card-hover">
+                        <div class="text-4xl mb-4">☁️</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Computación en la Nube</h4>
+                        <p class="text-gray-600 mb-4">Arquitectura cloud, DevOps y administración de infraestructura digital.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 4 años</li>
+                            <li>• Modalidad: Presencial/Virtual</li>
+                            <li>• Certificaciones AWS/Azure</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Doctorados -->
+            <div>
+                <h3 class="text-2xl font-bold text-dark-red mb-8 text-center">Programas de Doctorado</h3>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <div class="text-5xl mb-4">🎓</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Doctorado en Ciencias Computacionales</h4>
+                        <p class="text-gray-600 mb-4">Investigación avanzada en algoritmos, teoría computacional y sistemas distribuidos.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 3-4 años</li>
+                            <li>• Investigación original</li>
+                            <li>• Publicaciones internacionales</li>
+                            <li>• Beca de investigación disponible</li>
+                        </ul>
+                    </div>
+
+                    <div class="bg-white rounded-lg shadow-lg p-8 card-hover">
+                        <div class="text-5xl mb-4">🧠</div>
+                        <h4 class="text-xl font-bold text-navy mb-3">Doctorado en Inteligencia Artificial</h4>
+                        <p class="text-gray-600 mb-4">Investigación en IA avanzada, redes neuronales y computación cognitiva.</p>
+                        <ul class="text-sm text-gray-500 space-y-1">
+                            <li>• Duración: 3-4 años</li>
+                            <li>• Laboratorios de IA</li>
+                            <li>• Colaboración internacional</li>
+                            <li>• Financiamiento disponible</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nosotros Section -->
+    <section id="nosotros" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Sobre Digi-Talent</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    Existe para acercar a los jóvenes y adolescentes al mundo de la tecnología, brindándoles herramientas prácticas para su futuro académico y profesional.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h3 class="text-2xl font-bold text-dark-red mb-4">Nuestra Misión</h3>
+                    <p class="text-gray-600 mb-6">
+                        Formar profesionales altamente capacitados en tecnologías emergentes, proporcionando educación de calidad mundial 
+                        que prepare a los jóvenes para liderar la transformación digital en sus comunidades y el mundo.
+                    </p>
+                    <h3 class="text-2xl font-bold text-dark-red mb-4">Nuestra Visión</h3>
+                    <p class="text-gray-600">
+                        Ser el instituto de referencia en educación tecnológica en América Latina, reconocido por la excelencia 
+                        académica, la innovación pedagógica y el impacto de nuestros graduados en la industria tecnológica global.
+                    </p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-lg">
+                    <h3 class="text-2xl font-bold text-navy mb-6">¿Por qué elegir Digi-Talent?</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <span class="text-dark-red text-xl mr-3">✓</span>
+                            <span class="text-gray-600">Profesores con experiencia en la industria tecnológica</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-dark-red text-xl mr-3">✓</span>
+                            <span class="text-gray-600">Laboratorios equipados con tecnología de vanguardia</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-dark-red text-xl mr-3">✓</span>
+                            <span class="text-gray-600">Convenios con empresas líderes para prácticas profesionales</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-dark-red text-xl mr-3">✓</span>
+                            <span class="text-gray-600">Certificaciones internacionales incluidas en el programa</span>
+                        </li>
+                        <li class="flex items-start">
+                            <span class="text-dark-red text-xl mr-3">✓</span>
+                            <span class="text-gray-600">95% de empleabilidad al graduarse</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Estadísticas -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                <div class="bg-navy text-white p-6 rounded-lg">
+                    <div class="text-3xl font-bold mb-2">2,500+</div>
+                    <div class="text-sm">Estudiantes Activos</div>
+                </div>
+                <div class="bg-dark-red text-white p-6 rounded-lg">
+                    <div class="text-3xl font-bold mb-2">95%</div>
+                    <div class="text-sm">Empleabilidad</div>
+                </div>
+                <div class="bg-navy text-white p-6 rounded-lg">
+                    <div class="text-3xl font-bold mb-2">150+</div>
+                    <div class="text-sm">Empresas Aliadas</div>
+                </div>
+                <div class="bg-dark-red text-white p-6 rounded-lg">
+                    <div class="text-3xl font-bold mb-2">15</div>
+                    <div class="text-sm">Años de Experiencia</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section id="contacto" class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Contáctanos</h2>
+                <p class="text-lg text-gray-600">
+                    ¿Listo para comenzar tu futuro en tecnología? Estamos aquí para ayudarte
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-2xl font-bold text-dark-red mb-6">Información de Contacto</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="bg-navy text-white p-3 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-navy">Dirección</div>
+                                <div class="text-gray-600">Av. Xalapa 299-281, Xalapa, Ver</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="bg-navy text-white p-3 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-navy">Teléfono</div>
+                                <div class="text-gray-600">+52 2321975206</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="bg-navy text-white p-3 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-navy">Email</div>
+                                <div class="text-gray-600">digitalent@gmal.edu.mx</div>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center">
+                            <div class="bg-navy text-white p-3 rounded-lg mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="font-semibold text-navy">Horarios</div>
+                                <div class="text-gray-600">Lun - Vie: 8:00 AM - 6:00 PM</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-lg shadow-lg">
+                    <h3 class="text-2xl font-bold text-dark-red mb-6">Solicita Información</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Nombre Completo</label>
+                            <input type="text" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Teléfono</label>
+                            <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Carrera de Interés</label>
+                            <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent">
+                                <option>Selecciona una carrera</option>
+                                <option>Ingeniería en Software</option>
+                                <option>Inteligencia Artificial</option>
+                                <option>Ciberseguridad</option>
+                                <option>Ciencia de Datos</option>
+                                <option>Desarrollo de Videojuegos</option>
+                                <option>Computación en la Nube</option>
+                                <option>Doctorado en Ciencias Computacionales</option>
+                                <option>Doctorado en Inteligencia Artificial</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-navy focus:border-transparent"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-navy text-white py-3 px-6 rounded-lg font-semibold hover:bg-blue-800 transition-colors">
+                            Enviar Solicitud
+                        </button>
+                    </form>
+                    <div id="form-message" class="mt-4 p-4 rounded-lg hidden"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4">Digi-Talent</h3>
+                    <p class="text-gray-300">
+                        Formando los líderes tecnológicos del futuro con educación de calidad mundial.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Carreras</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>Ingeniería en Software</li>
+                        <li>Inteligencia Artificial</li>
+                        <li>Ciberseguridad</li>
+                        <li>Ciencia de Datos</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Enlaces</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="#inicio" class="hover:text-white transition-colors">Inicio</a></li>
+                        <li><a href="#carreras" class="hover:text-white transition-colors">Carreras</a></li>
+                        <li><a href="#nosotros" class="hover:text-white transition-colors">Nosotros</a></li>
+                        <li><a href="#contacto" class="hover:text-white transition-colors">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-4">Síguenos</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">Facebook</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">Twitter</a>
+                        <a href="#" class="text-gray-300 hover:text-white transition-colors">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2025 Digi-Talent Instituto de Educación Tecnológica. Hecho en Instituto Tecnologico Superior de Misantla</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    // Close mobile menu if open
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Contact form handling
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const messageDiv = document.getElementById('form-message');
+            messageDiv.className = 'mt-4 p-4 rounded-lg bg-green-100 text-green-800';
+            messageDiv.textContent = '¡Gracias por tu interés! Nos pondremos en contacto contigo pronto.';
+            messageDiv.classList.remove('hidden');
+            
+            // Reset form
+            this.reset();
+            
+            // Hide message after 5 seconds
+            setTimeout(() => {
+                messageDiv.classList.add('hidden');
+            }, 5000);
+        });
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', function() {
+            const navbar = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                navbar.classList.add('shadow-xl');
+            } else {
+                navbar.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'98e499d937e82b3d',t:'MTc2MDQxODk0OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
